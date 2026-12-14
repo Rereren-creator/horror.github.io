@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <title>Fear Lab</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/form.js" defer></script>
+    <script src="js/quests.js" defer></script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Sharp" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+
+        <span class="material-icons-sharp" id="menu-open">menu</span>
+
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="logo">
+            <span>FEAR LAB</span>
+        </a>
+
+        <span class="material-icons-sharp" id="menu-close">close</span>
+
+        <nav>
+            <a href="#">Локации</a>
+            <a href="#">Уровни страха</a>
+            <a href="#">Стоимость и бронь</a>
+            <a href="#">Забронировать</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <div class="content">
+
+            <div class="screamer">
+                <img src="img/screamer.png" alt="бууу">
+            </div>
+
+            <div class="img-title">
+                <img src="" alt="photo" id="imgMain">
+                <div class="text">
+                    <h2 id="img-text"></h2>
+                    <div class="boxes">
+                        <div class="box" id="box1"></div>
+                        <div class="box" id="box2"></div>
+                        <div class="box" id="box3"></div>
+                    </div>
+                    <button id="btn1">Записаться</button>
+                </div>
+            </div>
+
+            <h3>Описание</h3>
+            <p id="desc">
+                Текст — зафиксированная на каком-либо материальном носителе человеческая мысль; в общем плане связная и полная последовательность символов. Существуют две основные трактовки понятия «текст»: имманентная и репрезентативная. Имманентный подход подразумевает отношение к тексту как к автономной реальности, нацеленность на выявление его внутренней структуры
+            </p>
+
+            <h3>Цены и уровни страха</h3>
+            <div class="prices"></div>
+
+            <h3>Расписание</h3>
+
+            <div class="timetable">
+
+                <div class="day">
+                    <div class="left">
+                        <span class="date">12.12.25</span>
+                        <span class="day-n">ПН</span>
+                    </div>
+                    <div class="right">
+                        <span class="time">1:00</span>
+                        <span class="time">1:00</span>
+                        <span class="time">1:00</span>
+                        <span class="time">1:00</span>
+                        <span class="time">1:00</span>
+                        <span class="time">1:00</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <button id="btn2">Записаться</button>
+
+            <div class="appointment">
+                <span class="material-icons-sharp" id="close">close</span>
+                <form method="post">
+                    <input type="text" placeholder="ФИО">
+                    <input type="email" placeholder="Email">
+                    <input type="number" min="2" max="15" placeholder="Кол-во участников">
+                    <select name="type">
+                        <option>Легкий режим</option>
+                        <option selected>Средний режим</option>
+                        <option>Сложный режим</option>
+                    </select>
+                    <input type="datetime-local" placeholder="Дата и время">
+                    <button type="submit">Записаться</button>
+                </form>
+            </div>
+
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="left">
+            <div class="name">
+                <img src="img/logo.png" alt="logo">
+                <span>FEAR LAB</span>
+            </div>
+            <a href="https://t.me/fearlabb_bot"><div class="name">
+                <img src="img/tg.png" alt="ТГ">
+                <span>мы в телеграм</span>
+            </div></a>
+        </div>
+        <div class="right">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1194.6536504102494!2d50.15371305258032!3d53.21234531651817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x416618e22bd879d3%3A0xba95cda9bb3a030b!2sSamara%2C%20Samara%20oblast%2C%20Venemaa!5e0!3m2!1set!2see!4v1796591269715!5m2!1set!2see" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+    </footer>
+    
+</body>
+</html>
